@@ -1,0 +1,6 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="100" fill="#2d2d2d"/>
+  <circle cx="100" cy="100" r="98" stroke="rgba(201,168,76,0.1)" stroke-width="1"/>
+  <circle cx="100" cy="100" r="30" stroke="rgba(201,168,76,0.2)" stroke-width="1.5" fill="none"/>
+  <text x="100" y="110" text-anchor="middle" fill="rgba(201,168,76,0.3)" font-family="Georgia, serif" font-size="18">✦</text>
+</svg>
